@@ -1,0 +1,65 @@
+ilor report
+
+gmetter 
+مريم الاشرمممم
+
+jmeter :
+why functional testing isn't enough?
+
+types of perfomancrr testing :
+1- load testing : simulates a real-world load on the system to see how it performs under , 
+		  determine the maximum number of users or transactions the system can handle,
+                  It checks the product's ability to perform under anticipated user loads, 
+                  The objective is to identify performance congestion before the software product is launched in the market.
+
+2- stress testing : s a type of load testing that tests the system's ability to handle a high load above normal usage levels
+                   t of the system and any potential issues that may occur under heavy load conditions. It involves testing a product under extreme workloads to see whether it handles high traffic or not.
+                   he objective is to identify the breaking point of a software product.
+                   if we have 1000 users what happen if moe han 1000 uses 
+
+3- Endurance testing or soak testing : it focuses on the long-term behavior of the system under a constant load. It is performed to ensure the software can handle the expected load over a long period 
+                                       لو عندي 1000 user دخلواا دوقتي مش مشكله بس هل علي ال long term وكل شويه هيبي ا=تماما ولا لا 
+
+4- spike testing : is a type of load testing that tests the system's ability to handle sudden spikes in traffic
+                   مثلا لو ال website فاضي وفجأه دخل users كتتتيررر ه هيتحمل ولا لا 
+
+5- volume testing :  large number of data is saved in a database and the overall software system's behavior is observed.
+                     The objective is to check the product's performance under varying database volumes.
+
+How to install jmeeter
+1- install java gre download 
+2- download jmeeter always download binary not source 
+
+the main elemnts that exist in jmeeter 
+1-thread group : what user do anything related of user  exist inside thread groub 
+2-configration elemnts :تضيف Headers زي Authorization أو Content-Type.CSV Data Set Config: لو عايزة تستخدم بيانات مختلفة لكل مستخدم
+                        CSV Data Set Config: لو عايزة تستخدم بيانات مختلفة لكل مستخدم
+
+3- Listeners : ال حاجات ا هشوها بعد لما اشغل ال test 
+4-times : تضيف وقت انتظار بين كل Request والتاني.
+          Delay 2 ثانية بين كل Request عشان يحاكي الواقع.
+5- preposseor : بيتعمو مع ا ل request , 
+6-postprosseror : ققيل ما ا response يجي 
+7- assertions : cheeck if the respone correct or not correct 
+8- samplers : الل request ال هتتبعتت 
+
+
+note: CSV (comma seperated value) : يعني ال values كلها مفصولهه ب comma
+      ال csv لو حطيتها في ال ال theread group هتبقي visible بس لل thread grroub ده
+     
+
+
+
+
+
+
+
+
+
+https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+
+the difference between cookie and 
+1- ننضف الدنيا 
+2- correlation 
+3- excution 
+4- 
