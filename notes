@@ -43,6 +43,18 @@ the main elemnts that exist in jmeeter
 7- assertions : cheeck if the respone correct or not correct 
 8- samplers : الل request ال هتتبعتت 
 
+How to make correlation about dynamic values ?
+السيرفر ببعتلو request بقولو ان انا عاوزه اعمل login مثلا فيحدد ال token بتاعي
+1- take token of any post 
+2- go to /view Tree Results 
+3- Search about this token 
+4- after result show go to response and search  take all token 
+5- go to the same record aand we want to make Regix on this (click add and choose post processor and choose regular expression exctracor )
+6- put all token that take it in regular expression 
+7- remove the value in quotes from token Replace it with (.+?) انا كده بقولو اعمل extract لاي حاجه بين الكلمتين دوللل 
+8- name the variable with token 
+9-    
+
 
 note: CSV (comma seperated value) : يعني ال values كلها مفصولهه ب comma
       ال csv لو حطيتها في ال ال theread group هتبقي visible بس لل thread grroub ده
@@ -58,7 +70,7 @@ note: CSV (comma seperated value) : يعني ال values كلها مفصولهه
 
 https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
 
-the difference between cookie and 
+the difference between cookie and token and session id 
 1- ننضف الدنيا 
 2- correlation 
 3- excution 
